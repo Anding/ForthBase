@@ -145,6 +145,6 @@
 ' load.ForthSeizaStack library-loader ForthSeizaStack
 
 : load.AstroImagingInForth ( -- )
-    s" %libdir%\AstroImagingInForth\capabilities\AstroImagingInForth.f" included
+    s" %libdir%\AstroImagingInForth\src\AstroImagingInForth.f" included
 ;
 ' load.AstroImagingInForth library-loader AstroImagingInForth

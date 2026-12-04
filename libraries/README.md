@@ -105,7 +105,7 @@ internal modules and former aliases have no separate registry entries.
 ForthBase is the exception and retains its smaller utility loaders.
 ImageAnalysis loads statistics, display, stars and focus-curve bindings together.
 AstroImagingInForth includes its own image paths and mount alignment, and loads
-Seiza directly without ASTAP support or conditional solver selection.
+Seiza directly as its only solver.
 
 ## Diagnostics
 
